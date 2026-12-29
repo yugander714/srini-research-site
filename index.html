@@ -11,13 +11,19 @@
     <meta name="author" content="Srinivasateja Songa" />
     <meta name="theme-color" content="#f4efe6" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#12161c" media="(prefers-color-scheme: dark)" />
+    <!-- Google Search Console: paste the verification token into data/site.json
+         as googleSiteVerification, then run python3 scripts/build.py.
+         Leave the value empty until Search Console gives you a token. -->
+    <meta name="google-site-verification" content="" />
+    <link rel="canonical" href="https://yugander714.github.io/srini-research-site/" />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yugander714.github.io/srini-research-site/" />
     <meta property="og:title" content="Srinivasateja Songa" />
     <meta
       property="og:description"
       content="Software Engineer Principal at The Home Depot and researcher. IEEE Senior Member · SCRS Fellow. Atlanta, Georgia, USA."
     />
-    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:image" content="https://yugander714.github.io/srini-research-site/og.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -28,17 +34,18 @@
       name="twitter:description"
       content="Software Engineer Principal at The Home Depot and researcher. IEEE Senior Member · SCRS Fellow."
     />
-    <meta name="twitter:image" content="/og.jpg" />
-    <link rel="icon" href="/favicon.ico" sizes="any" />
-    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <meta name="twitter:image" content="https://yugander714.github.io/srini-research-site/og.jpg" />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Source+Sans+3:wght@400;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/css/styles.css" />
+    <link rel="stylesheet" href="css/styles.css" />
     <script>
       (function () {
         try {
@@ -55,7 +62,8 @@
         "@type": "Person",
         "name": "Srinivasateja Songa",
         "alternateName": ["Srini Songa", "Srini"],
-        "image": "/assets/headshot.jpg",
+        "url": "https://yugander714.github.io/srini-research-site/",
+        "image": "https://yugander714.github.io/srini-research-site/assets/headshot.jpg",
         "jobTitle": "Software Engineer Principal",
         "worksFor": {
           "@type": "Organization",
@@ -113,10 +121,10 @@
     <main id="main">
       <section class="hero wrap" id="top">
         <picture>
-          <source srcset="/assets/headshot.webp" type="image/webp" />
+          <source srcset="assets/headshot.webp" type="image/webp" />
           <img
             class="portrait"
-            src="/assets/headshot.jpg"
+            src="assets/headshot.jpg"
             width="600"
             height="600"
             alt="Portrait of Srinivasateja Songa"
@@ -315,6 +323,6 @@
       </div>
     </footer>
 
-    <script src="/js/site.js" defer></script>
+    <script src="js/site.js" defer></script>
   </body>
 </html>

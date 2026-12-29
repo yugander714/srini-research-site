@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://yugander714.github.io/srini-research-site/sitemap.xml
