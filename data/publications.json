@@ -1,0 +1,215 @@
+{
+  "publications": [
+    {
+      "id": "cryptid-ica-2026",
+      "title": "CRYPTID: Task-Scoped Cryptographic Identity for Federated Agent Systems",
+      "authors": [
+        "Siva Rama Krishna Varma Bayyavarapu",
+        "Vijayakumar Venganti",
+        "Srinivasa Teja Songa",
+        "Prabhu Sivapunniyam"
+      ],
+      "venue": "2026 IEEE International Conference on Agentic AI (ICA)",
+      "year": 2026,
+      "type": "conference",
+      "url": "https://attend.ieee.org/ica-2026/conference-program/",
+      "urlLabel": "Conference program",
+      "note": "DOI pending",
+      "badges": []
+    },
+    {
+      "id": "aiqea-mcsoc-2026",
+      "title": "AIQEA: An Autonomous AI-Driven Quality Embedding Architecture",
+      "authors": [
+        "Vinil Pasupuleti",
+        "Koushik K Ganeeb",
+        "Shyalendar Reddy Allala",
+        "Siva Rama Krishna Varma Bayyavarapu",
+        "Srinivasateja Songa",
+        "Shrey Tyagi"
+      ],
+      "venue": "19th IEEE International Symposium on Embedded Multicore/Many-core Systems-on-Chip (MCSoC)",
+      "year": 2026,
+      "type": "conference",
+      "url": "https://mcsoc-forum.org/site/index.php/program-2/",
+      "urlLabel": "Conference program",
+      "note": "DOI pending",
+      "badges": []
+    },
+    {
+      "id": "event-contract-drift-mcsoc-2026",
+      "title": "Event Contract Drift Detection and Impact Analysis in Enterprise Event-Driven Integration Systems",
+      "authors": [
+        "Siva Rama Krishna Varma Bayyavarapu",
+        "Srinivasateja Songa",
+        "Siva Prasad Nandi",
+        "Krishna Suman Dara",
+        "Raghuram Malpe Pai"
+      ],
+      "venue": "19th IEEE International Symposium on Embedded Multicore/Many-core Systems-on-Chip (MCSoC)",
+      "year": 2026,
+      "type": "conference",
+      "url": "https://mcsoc-forum.org/site/index.php/program-2/",
+      "urlLabel": "Conference program",
+      "note": "DOI pending",
+      "badges": []
+    },
+    {
+      "id": "effective-context-management-aic-2026",
+      "title": "Effective Context Management for LLM Agents via Hybrid Chat History Optimization",
+      "authors": [
+        "Srinivasateja Songa",
+        "Siva Rama Krishna Varma Bayyavarapu",
+        "Nagesh Gulkotwar",
+        "Vinil Pasupuleti",
+        "Shyalendar Reddy Allala",
+        "Shrey Tyagi"
+      ],
+      "venue": "2026 IEEE 5th World Conference on Applied Intelligence and Computing (AIC)",
+      "year": 2026,
+      "type": "conference",
+      "doi": "10.1109/AIC70896.2026.11717333",
+      "url": "https://doi.org/10.1109/AIC70896.2026.11717333",
+      "urlLabel": "DOI",
+      "badges": ["first-author"]
+    },
+    {
+      "id": "sla-aware-scheduling-aic-2026",
+      "title": "SLA-Aware Scheduling with Slack-Weighted Prioritization for Multi-Tenant Cloud Orchestration Systems",
+      "authors": [
+        "Siva Rama Krishna Varma Bayyavarapu",
+        "Srinivasateja Songa",
+        "Shyalendar Reddy Allala",
+        "Tejas Pravinbhai Patel",
+        "Shrey Tyagi"
+      ],
+      "venue": "2026 IEEE 5th World Conference on Applied Intelligence and Computing (AIC)",
+      "year": 2026,
+      "type": "conference",
+      "doi": "10.1109/AIC70896.2026.11717059",
+      "url": "https://doi.org/10.1109/AIC70896.2026.11717059",
+      "urlLabel": "DOI",
+      "badges": ["best-paper"]
+    },
+    {
+      "id": "llm-sop-intelligence-aic-2026",
+      "title": "LLM-Enhanced SOP Intelligence for Governed Insurance Workflow Orchestration",
+      "authors": [
+        "Shyalendar Reddy Allala",
+        "Shrey Tyagi",
+        "Srinivasateja Songa",
+        "Nagesh Gulkotwar"
+      ],
+      "venue": "2026 IEEE 5th World Conference on Applied Intelligence and Computing (AIC)",
+      "year": 2026,
+      "type": "conference",
+      "doi": "10.1109/AIC70896.2026.11717300",
+      "url": "https://doi.org/10.1109/AIC70896.2026.11717300",
+      "urlLabel": "DOI",
+      "badges": []
+    },
+    {
+      "id": "maat-aic-2026",
+      "title": "MAAT: Applied Computational Intelligence for Autonomous Software Testing via Deep Learning, Reinforcement Learning and Knowledge-Based Reasoning",
+      "authors": [
+        "Vinil Pasupuleti",
+        "Shyalendar Reddy Allala",
+        "Shrey Tyagi",
+        "Srinivas Teja Songa",
+        "Nagesh Gulkotwar"
+      ],
+      "venue": "2026 IEEE 5th World Conference on Applied Intelligence and Computing (AIC)",
+      "year": 2026,
+      "type": "conference",
+      "doi": "10.1109/AIC70896.2026.11716880",
+      "url": "https://doi.org/10.1109/AIC70896.2026.11716880",
+      "urlLabel": "DOI",
+      "badges": ["best-paper"]
+    },
+    {
+      "id": "behavioral-regression-aitest-2026",
+      "title": "Behavioral Regression Testing for Continuously Updated Machine Learning Models",
+      "authors": [
+        "Vinil Pasupuleti",
+        "Srinivasateja Songa",
+        "Nagesh Gulkotwar",
+        "Shyalendar Reddy Allala",
+        "Shrey Tyagi"
+      ],
+      "venue": "2026 IEEE International Conference on Artificial Intelligence Testing (AITest)",
+      "year": 2026,
+      "type": "conference",
+      "doi": "10.1109/AITest70988.2026.00030",
+      "url": "https://doi.org/10.1109/AITest70988.2026.00030",
+      "urlLabel": "DOI",
+      "badges": []
+    },
+    {
+      "id": "aintma-arxiv-2026",
+      "title": "AINTMA: Agentic AI Architecture for Autonomous Test Management with Generative Intelligence, Secure Cloud Communication and Adaptive Quality Analytics",
+      "authors": [
+        "Vinil Pasupuleti",
+        "Shyalendar Reddy Allala",
+        "Siva Rama Krishna Varma Bayyavarapu",
+        "Shrey Tyagi",
+        "Srinivasateja Songa"
+      ],
+      "venue": "arXiv preprint arXiv:2607.20452",
+      "year": 2026,
+      "type": "preprint",
+      "url": "https://arxiv.org/abs/2607.20452",
+      "urlLabel": "arXiv",
+      "badges": []
+    },
+    {
+      "id": "sop-knowledge-base-icaiset-2026",
+      "title": "SOP-Driven Knowledge Base Construction for Intelligent Insurance Workflow Orchestration",
+      "authors": [
+        "Shyalendar Reddy Allala",
+        "Vinil Pasupuleti",
+        "Siva Rama Krishna Varma Bayyavarapu",
+        "Shrey Tyagi",
+        "Srinivasateja Songa"
+      ],
+      "venue": "2026 International Conference on Artificial Intelligence, Systems, and Emerging Technologies (ICAISET)",
+      "year": 2026,
+      "type": "conference",
+      "doi": "10.1109/ICAISET66439.2026.11541371",
+      "url": "https://doi.org/10.1109/ICAISET66439.2026.11541371",
+      "urlLabel": "DOI",
+      "badges": []
+    },
+    {
+      "id": "tbivl-icaiset-2026",
+      "title": "TBIVL: A Unified Identity Verification Layer for Secure Agent-to-Service Context Exchange",
+      "authors": [
+        "Siva Rama Krishna Varma Bayyavarapu",
+        "Srinivasateja Songa",
+        "Siva Prasad Nandi"
+      ],
+      "venue": "2026 International Conference on Artificial Intelligence, Systems, and Emerging Technologies (ICAISET)",
+      "year": 2026,
+      "type": "conference",
+      "doi": "10.1109/ICAISET66439.2026.11541308",
+      "url": "https://doi.org/10.1109/ICAISET66439.2026.11541308",
+      "urlLabel": "DOI",
+      "badges": []
+    },
+    {
+      "id": "governed-graph-rag-preprint",
+      "title": "Governed Graph-RAG for Change Impact Analysis and Rule Evolution in Regulated Insurance Workflow Automation",
+      "authors": [
+        "Shyalendar Reddy Allala",
+        "Vinil Pasupuleti",
+        "Siva Rama Krishna Varma Bayyavarapu",
+        "Shrey Tyagi",
+        "Srinivasateja Songa"
+      ],
+      "venue": "Preprint",
+      "year": 2026,
+      "type": "preprint",
+      "note": "Public DOI or arXiv page not yet available",
+      "badges": []
+    }
+  ]
+}
