@@ -69,7 +69,7 @@ The public base URL lives in one place: [`data/site.json`](data/site.json).
 ```json
 {
   "baseUrl": "https://yugander714.github.io/srini-research-site/",
-  "googleSiteVerification": ""
+  "googleSiteVerification": "hME9yb4GXf2Owsqz_SppaDqotRmW0NmhTmCffW9hnTs"
 }
 ```
 
@@ -87,6 +87,6 @@ Relative asset paths do not need to change when the domain changes.
 
 ## Google Search Console
 
-Leave `googleSiteVerification` empty until Search Console gives you a token. Then paste the token into `data/site.json`, rebuild, and commit. The build writes it into the `google-site-verification` meta tag in the page head.
+`googleSiteVerification` holds the Google Search Console token. The build writes it into the `google-site-verification` meta tag in the page head. To replace the token, update `data/site.json`, rebuild, and commit.
 
 No application server or database is required.
