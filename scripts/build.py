@@ -5,12 +5,25 @@ from __future__ import annotations
 
 import html
 import json
+import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE = ROOT / "src" / "index.template.html"
 DATA = ROOT / "data" / "publications.json"
 OUTPUT = ROOT / "index.html"
+PUBLIC = ROOT / "public"
+
+# Files and folders the host should serve after a production build.
+PUBLIC_ENTRIES = (
+    "index.html",
+    "og.jpg",
+    "favicon.ico",
+    "robots.txt",
+    "assets",
+    "css",
+    "js",
+)
 
 BADGE_LABELS = {
     "best-paper": "Best Paper",
@@ -77,6 +90,21 @@ def render_publication(item: dict) -> str:
         </li>"""
 
 
+def write_public() -> None:
+    if PUBLIC.exists():
+        shutil.rmtree(PUBLIC)
+    PUBLIC.mkdir()
+    for name in PUBLIC_ENTRIES:
+        source = ROOT / name
+        destination = PUBLIC / name
+        if not source.exists():
+            raise SystemExit(f"Missing site file: {source}")
+        if source.is_dir():
+            shutil.copytree(source, destination)
+        else:
+            shutil.copy2(source, destination)
+
+
 def main() -> None:
     payload = json.loads(DATA.read_text(encoding="utf-8"))
     items = payload["publications"]
@@ -85,7 +113,8 @@ def main() -> None:
     if "{{PUBLICATIONS}}" not in template:
         raise SystemExit("Template is missing {{PUBLICATIONS}} placeholder")
     OUTPUT.write_text(template.replace("{{PUBLICATIONS}}", rendered), encoding="utf-8")
-    print(f"Wrote {OUTPUT} with {len(items)} publications")
+    write_public()
+    print(f"Wrote {OUTPUT} and {PUBLIC} with {len(items)} publications")
 
 
 if __name__ == "__main__":

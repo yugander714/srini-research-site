@@ -6,12 +6,12 @@ Static academic site for Srinivasateja (Srini) Songa. Pages are plain HTML and C
 
 ```bash
 python3 scripts/build.py
-python3 -m http.server 8000
+python3 -m http.server 8000 --directory public
 ```
 
 Then open [http://127.0.0.1:8000](http://127.0.0.1:8000).
 
-`npm run build` runs the same Python renderer. The committed `index.html` is the built page, so a static host can serve the repository root without a Node toolchain.
+`npm run build` runs the same Python renderer and writes the deployable site to `public/`. The committed `index.html` is the built page, so a static host can also serve the repository root without a Node toolchain.
 
 ## Add or update a publication
 
@@ -33,7 +33,7 @@ Useful fields:
 | `note` | Optional status, such as `DOI pending` |
 | `badges` | `best-paper` and/or `first-author` |
 
-Keep the list in the order you want it to appear. After editing, rebuild and commit both `data/publications.json` and `index.html`.
+Keep the list in the order you want it to appear. After editing, rebuild and commit `data/publications.json`, `index.html`, and the refreshed `public/` folder.
 
 ## Swap the headshot
 

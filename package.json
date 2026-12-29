@@ -4,6 +4,6 @@
   "description": "Personal academic website for Srinivasateja Songa",
   "scripts": {
     "build": "python3 scripts/build.py",
-    "start": "python3 -m http.server 8000"
+    "start": "python3 scripts/build.py && python3 -m http.server 8000 --directory public"
   }
 }
